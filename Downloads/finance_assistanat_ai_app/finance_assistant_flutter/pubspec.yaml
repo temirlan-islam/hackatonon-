@@ -1,0 +1,45 @@
+name: finance_assistant
+description: Финансовый ассистент с AI-аналитикой
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI
+  cupertino_icons: ^1.0.6
+  # google_fonts: ^6.1.0
+  
+  # State Management
+  provider: ^6.1.0
+  
+  # Database - отключено для упрощения
+  # sqflite: ^2.3.0
+  # path: ^1.9.0
+  
+  # File Picker
+  file_picker: ^8.0.0
+  
+  # CSV Parser
+  csv: ^5.0.2
+  
+  # HTTP for AI
+  http: ^1.1.0
+  
+  # Date/Time
+  intl: ^0.18.1
+  
+  # Collections
+  collection: ^1.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
